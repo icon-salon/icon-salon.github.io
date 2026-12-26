@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Айкон — салон красоты в Геленджике</title>
+<meta name="claude:search" content="Сайт салона красоты «Айкон» в Геленджике. Прайс-лист на стрижки, окрашивание, уход, брови, ресницы и макияж с подсчётом стоимости выбранных услуг, телефон и адрес. Тёмно-золотой минималистичный дизайн с анимацией золотых прядей.">
+<link href="https://fonts.googleapis.com/css2?family=Jost:wght@300;400;500&family=Oranienbaum&display=swap" rel="stylesheet">
+<style>
+:root{--espresso:#171009;--chestnut:#2b1f12;--gold:#c9a24b;--blond:#f0dc9f;--platinum:#f4ecd9;--bronze:#765716;
+--display:"Oranienbaum","Lora",Georgia,serif;--text:"Jost","Montserrat",system-ui,sans-serif;--pad:clamp(20px,6vw,96px)}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;background:var(--espresso)}
+body{font-family:var(--text);font-weight:300;font-size:17px;line-height:1.55;color:var(--platinum);background:var(--espresso);-webkit-font-smoothing:antialiased;overflow-x:clip}
+a{color:inherit;text-decoration:none}button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+h1,h2,h3{font-family:var(--display);font-weight:400}
+:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+header{position:fixed;z-index:30;inset:0 0 auto;display:flex;align-items:center;justify-content:flex-end;gap:16px;padding:calc(18px + env(safe-area-inset-top)) var(--pad) 18px;transition:background .4s,padding .4s,box-shadow .4s}
+header.solid{background:rgba(23,16,9,.92);backdrop-filter:blur(12px);padding-top:calc(10px + env(safe-area-inset-top));padding-bottom:10px;box-shadow:0 1px 0 rgba(201,162,75,.28)}
+header nav{display:flex;align-items:center;gap:clamp(16px,3vw,40px);font-size:15px;font-weight:400}
+header nav a.link{background:linear-gradient(var(--gold),var(--gold)) 0 100%/0 1px no-repeat;transition:background-size .35s;padding-bottom:3px}
+header nav a.link:hover{background-size:100% 1px}
+.pill{background:rgba(23,16,9,.7);border:1px solid var(--gold);border-radius:99px;padding:9px 20px;transition:background .3s,color .3s;white-space:nowrap}
+.pill:hover{background:var(--gold);color:var(--espresso)}
+@media(max-width:560px){header nav a.link{display:none}}
+</style>
+<header id="top-bar">
+  <nav>
+    <a class="link" href="#prices">Цены</a>
+    <a class="link" href="#contacts">Контакты</a>
+    <a class="pill" href="tel:+79011001346">Позвонить</a>
+  </nav>
+</header>
+
+<style>
+.hero{position:sticky;top:0;height:100vh;height:100svh;min-height:560px;display:flex;flex-direction:column;justify-content:flex-end;padding:0 var(--pad) clamp(56px,9vh,104px);overflow:hidden;isolation:isolate}
+.hero canvas{position:absolute;inset:0;width:100%;height:100%;z-index:-2;touch-action:pan-y}
+.hero::after{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;background:linear-gradient(to top,var(--espresso) 4%,rgba(23,16,9,.72) 32%,transparent 62%)}
+.hero h1{font-size:clamp(68px,min(20vw,29vh),290px);line-height:.88;letter-spacing:-.015em;margin-left:-.02em;user-select:none}
+.hero h1 .line{display:flex}
+.hero h1 .line span{display:inline-block;padding:.06em 0;color:var(--gold);background:linear-gradient(105deg,#9c7627 0%,#d8b45c 30%,#fff5cf 46%,#d8b45c 58%,#9c7627 100%);background-size:300% 100%;-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;animation:rise 1.3s cubic-bezier(.16,1,.3,1) both,shine 7s ease-in-out infinite;animation-delay:calc(var(--i)*.09s + .25s),calc(var(--i)*.18s + 1.6s)}
+@keyframes rise{from{opacity:0;transform:translateY(.35em) rotate(5deg);filter:blur(14px)}to{opacity:1;transform:none;filter:blur(0)}}
+@keyframes shine{0%{background-position:100% 0}45%,100%{background-position:0 0}}
+.hero-row{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:28px;margin-top:22px;animation:appear 1.2s 1s both}
+@keyframes appear{from{opacity:0;transform:translateY(16px)}}
+.hero p{max-width:26ch;font-size:clamp(19px,2vw,26px);line-height:1.4}
+.actions{display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:12px 28px;border-radius:99px;font-weight:500;font-size:16px;position:relative;overflow:hidden;transition:transform .25s}
+.btn::after{content:"";position:absolute;top:0;bottom:0;width:40%;left:-60%;transform:skewX(-20deg);background:linear-gradient(90deg,transparent,rgba(255,255,255,.55),transparent);transition:left .7s}
+.btn:hover::after{left:130%}
+.btn-gold{background:var(--gold);color:var(--espresso)}
+.btn-line{box-shadow:inset 0 0 0 1px rgba(240,220,159,.55)}
+</style>
+<section class="hero" id="top">
+  <canvas id="hair" aria-hidden="true"></canvas>
+  <h1 aria-label="Твоя эстетика"><span class="line"><span style="--i:0" aria-hidden="true">Т</span><span style="--i:1" aria-hidden="true">в</span><span style="--i:2" aria-hidden="true">о</span><span style="--i:3" aria-hidden="true">я</span></span><span class="line"><span style="--i:4" aria-hidden="true">э</span><span style="--i:5" aria-hidden="true">с</span><span style="--i:6" aria-hidden="true">т</span><span style="--i:7" aria-hidden="true">е</span><span style="--i:8" aria-hidden="true">т</span><span style="--i:9" aria-hidden="true">и</span><span style="--i:10" aria-hidden="true">к</span><span style="--i:11" aria-hidden="true">а</span></span></h1>
+  <div class="hero-row">
+    <p>Салон красоты в&nbsp;Геленджике: волосы, брови, ресницы и&nbsp;макияж</p>
+    <div class="actions">
+      <a class="btn btn-gold" href="#prices">Смотреть цены</a>
+      <a class="btn btn-line" href="tel:+79011001346">8 (901) 100-13-46</a>
+    </div>
+  </div>
+</section>
+
+<style>
+.prices{position:relative;z-index:2;background:var(--platinum);color:var(--espresso);border-radius:clamp(28px,5vw,64px) clamp(28px,5vw,64px) 0 0;padding:clamp(72px,10vw,140px) var(--pad) clamp(64px,9vw,120px)}
+.prices h2{font-size:clamp(46px,8vw,112px);line-height:.98}
+.prices .lead{margin-top:18px;max-width:46ch;color:#5b4a31}
+.layout{display:grid;grid-template-columns:minmax(200px,1fr) minmax(0,2.6fr);gap:clamp(24px,6vw,96px);margin-top:clamp(36px,6vw,80px);align-items:start}
+.cats{position:sticky;top:96px;display:flex;flex-direction:column;align-items:flex-start}
+.cats a{position:relative;z-index:1;font-family:var(--display);font-size:clamp(20px,1.9vw,28px);padding:8px 18px;border-radius:99px;transition:color .35s;white-space:nowrap}
+.cats a.on{color:var(--blond)}
+.glider{position:absolute;left:0;top:0;height:0;width:0;background:var(--espresso);border-radius:99px;transition:transform .5s cubic-bezier(.7,0,.2,1),width .5s cubic-bezier(.7,0,.2,1),height .3s}
+.group{scroll-margin-top:96px;margin-bottom:clamp(64px,8vw,112px)}
+.group:last-child{margin-bottom:0}
+.group h3{font-size:clamp(34px,4vw,54px);line-height:1.1}
+.lock{display:block;width:100%;height:38px;margin:4px 0 6px;overflow:visible}
+.lock path{fill:none;stroke:var(--gold);stroke-width:1;vector-effect:non-scaling-stroke}
+.js .lock{clip-path:inset(-10px 100% -10px 0);transition:clip-path 1.6s cubic-bezier(.65,0,.25,1)}
+.js .group.seen .lock{clip-path:inset(-10px 0 -10px 0)}
+.group ul{list-style:none}
+.row{display:grid;grid-template-columns:26px minmax(0,1fr) auto;align-items:center;gap:14px;width:100%;text-align:left;padding:17px 0;position:relative;border-bottom:1px solid rgba(118,87,22,.2)}
+.row::after{content:"";position:absolute;left:0;right:0;bottom:-1px;height:1px;background:var(--bronze);transform:scaleX(0);transform-origin:left;transition:transform .5s cubic-bezier(.6,0,.2,1)}
+.row:hover::after,.row[aria-pressed=true]::after{transform:scaleX(1)}
+.mark{width:24px;height:24px;border-radius:50%;border:1px solid var(--gold);position:relative;transition:background .3s,transform .4s cubic-bezier(.3,2,.4,1)}
+.mark::before,.mark::after{content:"";position:absolute;left:6px;top:10.5px;width:10px;height:1px;background:var(--bronze);transition:transform .35s,background .3s}
+.mark::after{transform:rotate(90deg)}
+.row[aria-pressed=true] .mark{background:var(--espresso);border-color:var(--espresso);transform:scale(1.12)}
+.row[aria-pressed=true] .mark::before{background:var(--blond);transform:rotate(180deg)}
+.row[aria-pressed=true] .mark::after{background:var(--blond);transform:rotate(180deg)}
+.name{font-size:clamp(17px,1.5vw,20px);line-height:1.35;transition:transform .35s}
+.row:hover .name{transform:translateX(6px)}
+.price{font-family:var(--display);font-size:clamp(22px,2.2vw,30px);white-space:nowrap;color:var(--bronze);text-align:right}
+.price small{font-family:var(--text);font-size:14px;margin-right:5px}
+.note{margin-top:56px;max-width:52ch;color:#5b4a31;font-size:15px}
+@media(max-width:820px){
+ .layout{display:block}
+ .cats{top:58px;z-index:5;flex-direction:row;overflow-x:auto;scrollbar-width:none;margin:0 calc(var(--pad)*-1) 36px;padding:12px var(--pad);background:rgba(244,236,217,.96)}
+ .cats::-webkit-scrollbar{display:none}
+ .cats a{font-size:19px;padding:6px 15px;flex:none}
+ .group{scroll-margin-top:132px}
+}
+</style>
+<main class="prices" id="prices">
+  <h2>Услуги и&nbsp;цены</h2>
+  <p class="lead">Нажимайте на услуги, чтобы сложить свой визит и&nbsp;увидеть примерную сумму.</p>
+  <div class="layout">
+    <nav class="cats" aria-label="Разделы прайса"><span class="glider"></span>
+      <a href="#cut">Стрижки</a><a href="#color">Окрашивание</a><a href="#care">Укладка и уход</a><a href="#brows">Брови и ресницы</a><a href="#makeup">Макияж</a>
+    </nav>
+    <div id="groups">
+      <section class="group" id="cut"><h3>Стрижки</h3><ul data-items="Мужская стрижка|500|1;Женская стрижка|800|1;Детская стрижка|500|1;Чёлка|300|0;Коррекция бороды|500|1"></ul></section>
+      <section class="group" id="color"><h3>Окрашивание</h3><ul data-items="Окрашивание волос краской клиента|1800|1;Окрашивание волос, корни|2500|0;Окрашивание волос полное|3000|1;Мелирование волос|3000|1;Колорирование волос|4000|1;Блондирование волос|3000|1;Тонирование волос|1500|1;Тонирование волос + уход|2000|1"></ul></section>
+      <section class="group" id="care"><h3>Укладка и&nbsp;уход</h3><ul data-items="Укладка волос|800|1;Холодный ботокс волос|2000|1;Локоны|1000|1;Причёска|2000|1"></ul></section>
+      <section class="group" id="brows"><h3>Брови и&nbsp;ресницы</h3><ul data-items="Коррекция бровей|400|1;Окрашивание бровей|400|0;Окрашивание ресниц|400|0;Ламинирование бровей + окрашивание|1000|0;Ламинирование ресниц + окрашивание|1500|0"></ul></section>
+      <section class="group" id="makeup"><h3>Макияж</h3><ul data-items="Макияж|2000|1;Детский макияж|1200|1"></ul></section>
+      <p class="note">Точную стоимость определяет мастер на консультации: она зависит от длины и густоты волос и сложности работы.</p>
+    </div>
+  </div>
+</main>
+
+<style>
+.contacts{position:relative;z-index:2;background:var(--gold);color:var(--espresso);padding:clamp(80px,11vw,160px) var(--pad) calc(40px + env(safe-area-inset-bottom));overflow:hidden}
+.contacts h2{font-size:clamp(40px,6vw,84px);line-height:1}
+.master{margin-top:clamp(32px,5vw,64px);font-family:var(--display);font-size:clamp(28px,3.6vw,52px);line-height:1.2}
+.phone{display:flex;flex-wrap:wrap;column-gap:.25em;margin-top:8px;font-family:var(--display);font-size:clamp(44px,10.4vw,160px);line-height:1.05;font-variant-numeric:lining-nums tabular-nums}
+.phone .w{display:inline-flex;white-space:pre}
+.phone .d{display:inline-block;height:1.05em;overflow:hidden}
+.phone .r{display:flex;flex-direction:column;transform:translateY(calc(var(--n)*-1.05em))}
+.phone .r b{font-weight:400;height:1.05em;display:block}
+.js .phone .r{transform:none;transition:transform 1.8s cubic-bezier(.2,.8,.1,1);transition-delay:calc(var(--i)*.07s)}
+.js .phone.seen .r{transform:translateY(calc(var(--n)*-1.05em))}
+.where{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:32px;border-top:1px solid rgba(23,16,9,.4);margin-top:clamp(32px,5vw,64px);padding-top:32px}
+.where address{font-style:normal;font-family:var(--display);font-size:clamp(28px,3.6vw,52px);line-height:1.2}
+.contacts .btn-gold{background:var(--espresso);color:var(--blond)}
+.contacts .btn-line{box-shadow:inset 0 0 0 1px var(--espresso)}
+.channel{display:flex;align-items:center;justify-content:space-between;gap:20px;position:relative;isolation:isolate;overflow:hidden;margin-top:clamp(40px,6vw,72px);padding:clamp(28px,4vw,56px) clamp(22px,4vw,56px);border-radius:clamp(24px,3vw,40px);background:var(--espresso);color:var(--platinum);transition:transform .5s cubic-bezier(.16,1,.3,1)}
+.channel:hover{transform:translateY(-6px)}
+.curl{position:absolute;inset:0;width:100%;height:100%;z-index:-1;opacity:.55}
+.curl path{fill:none;stroke:var(--gold);stroke-width:1;vector-effect:non-scaling-stroke;stroke-dasharray:1600;animation:draw 7s ease-in-out infinite alternate}
+.curl path:nth-child(2){animation-delay:.3s;opacity:.6}.curl path:nth-child(3){animation-delay:.6s;opacity:.4}
+@keyframes draw{from{stroke-dashoffset:1100}60%,to{stroke-dashoffset:0}}
+.channel strong{display:block;font-family:var(--display);font-weight:400;font-size:clamp(32px,4.6vw,68px);line-height:1.05;color:var(--blond);margin-bottom:10px}
+.go{flex:none;width:clamp(52px,6vw,84px);aspect-ratio:1;border-radius:50%;background:var(--gold);display:grid;place-items:center}
+.go svg{width:42%;fill:none;stroke:var(--espresso);stroke-width:1.6;transition:transform .4s cubic-bezier(.3,2,.4,1)}
+.channel:hover .go svg{transform:rotate(45deg)}
+footer{margin-top:clamp(72px,10vw,140px);font-size:14px;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+footer a{text-decoration:underline;text-underline-offset:4px}
+</style>
+<section class="contacts" id="contacts">
+  <h2>Ждём вас</h2>
+  <p class="master">Мастер Элина</p>
+  <a class="phone" id="phone" href="tel:+79011001346" aria-label="Позвонить 8 (901) 100-13-46">8 (901) 100-13-46</a>
+  <div class="where">
+    <address>ул. Островского, 79&nbsp;А<br>Геленджик</address>
+    <div class="actions">
+      <a class="btn btn-gold" target="_blank" rel="noopener" href="https://yandex.ru/maps/?text=%D0%93%D0%B5%D0%BB%D0%B5%D0%BD%D0%B4%D0%B6%D0%B8%D0%BA%2C%20%D1%83%D0%BB%D0%B8%D1%86%D0%B0%20%D0%9E%D1%81%D1%82%D1%80%D0%BE%D0%B2%D1%81%D0%BA%D0%BE%D0%B3%D0%BE%2C%2079%D0%90">Открыть на карте</a>
+      <button class="btn btn-line" id="copy-phone" type="button">Скопировать номер</button>
+    </div>
+  </div>
+  <a class="channel" target="_blank" rel="noopener" href="https://max.ru/join/6vk1EpvGO_Bb5Ol-0np2x_IhJYxZPtCdnrZabwGI9-0">
+    <svg class="curl" viewBox="0 0 600 200" preserveAspectRatio="none" aria-hidden="true"><path d="M0 150C120 210 200 10 340 70S500 190 600 40"/><path d="M0 165C130 215 210 35 345 85S505 175 600 62"/><path d="M0 135C105 195 195 -10 335 55S495 200 600 20"/></svg>
+    <span class="channel-text"><strong>Наши причёски</strong><span>Смотрите работы в канале в&nbsp;MAX</span></span>
+    <span class="go" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M6 18L18 6M8 6h10v10"/></svg></span>
+  </a>
+  <footer><span>Салон красоты «Айкон»</span><a href="#top">Наверх</a></footer>
+</section>
+
+<style>
+.visit{position:fixed;z-index:40;left:50%;bottom:calc(12px + env(safe-area-inset-bottom));width:min(560px,calc(100% - 24px));transform:translate(-50%,160%);visibility:hidden;background:var(--espresso);color:var(--platinum);border-radius:28px;box-shadow:0 0 0 1px rgba(201,162,75,.55),0 24px 60px rgba(23,16,9,.45);transition:transform .6s cubic-bezier(.16,1,.3,1),visibility .6s}
+.visit.show{transform:translate(-50%,0);visibility:visible}
+.visit-bar{display:flex;align-items:center;gap:10px;padding:10px 10px 10px 22px}
+.sum{flex:1;text-align:left;min-width:0}
+.sum strong{display:block;font-family:var(--display);font-weight:400;font-size:28px;line-height:1.1;color:var(--blond);white-space:nowrap}
+.sum span{font-size:13px;text-decoration:underline;text-underline-offset:3px}
+.visit .btn{min-height:48px;padding:10px 22px}
+.panel{display:grid;grid-template-rows:0fr;visibility:hidden;transition:grid-template-rows .45s,visibility .45s}
+.visit.open .panel{grid-template-rows:1fr;visibility:visible}
+.panel>div{overflow:hidden;min-height:0}
+.inner{padding:18px 22px 8px;max-height:48vh;overflow-y:auto}
+.inner ul{list-style:none}
+.inner li{display:flex;gap:12px;align-items:center;padding:8px 0;border-bottom:1px solid rgba(201,162,75,.22);font-size:15px}
+.inner li span{flex:1}
+.inner li b{font-weight:400;white-space:nowrap;color:var(--blond)}
+.inner li button{width:32px;height:32px;font-size:22px;line-height:1;color:var(--gold)}
+.tools{display:flex;justify-content:space-between;gap:12px;padding:14px 0 6px;font-size:14px}
+.tools button{text-decoration:underline;text-underline-offset:4px}
+body.picking footer{padding-bottom:84px}
+</style>
+<div class="visit" id="visit" role="region" aria-label="Ваш визит">
+  <div class="panel" id="panel"><div><div class="inner">
+    <ul id="chosen"></ul>
+    <div class="tools"><button type="button" id="copy-list">Скопировать список</button><button type="button" id="clear">Очистить</button></div>
+  </div></div></div>
+  <div class="visit-bar">
+    <button type="button" class="sum" id="toggle" aria-expanded="false" aria-controls="panel"><strong id="total" aria-live="polite">0 р.</strong><span id="count"></span></button>
+    <a class="btn btn-gold" href="tel:+79011001346">Позвонить</a>
+  </div>
+</div>
+
+<script>
+(()=>{
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const calm=matchMedia('(prefers-reduced-motion: reduce)').matches;
+if(!calm)document.documentElement.classList.add('js');
+const fmt=n=>n.toLocaleString('ru-RU');
+
+/* прайс */
+const items=[];
+$$('ul[data-items]').forEach(ul=>{
+  ul.dataset.items.split(';').forEach(s=>{
+    const [name,p,from]=s.split('|'),it={id:items.length,name,price:+p,from:from==='1'};
+    items.push(it);
+    const li=document.createElement('li');
+    li.innerHTML=`<button type="button" class="row" aria-pressed="false" data-id="${it.id}"><span class="mark" aria-hidden="true"></span><span class="name">${name}</span><span class="price">${it.from?'<small>от</small>':''}${fmt(it.price)} р.</span></button>`;
+    ul.append(li);
+  });
+  ul.insertAdjacentHTML('beforebegin','<svg class="lock" viewBox="0 0 600 40" preserveAspectRatio="none" aria-hidden="true"><path d="M0 22C90 -4 170 44 290 22S480 4 600 18"/><path d="M0 26C110 4 180 40 300 24S490 12 600 14" opacity=".65"/><path d="M0 18C80 2 190 48 280 20S470 -4 600 22" opacity=".4"/></svg>');
+});
+
+/* выбор услуг */
+const picked=new Set(),visit=$('#visit'),totalEl=$('#total'),toggle=$('#toggle');
+let shown=0,raf=0;
+const words=n=>{const a=n%10,b=n%100;return a===1&&b!==11?'услуга':a>=2&&a<=4&&(b<12||b>14)?'услуги':'услуг'};
+const list=()=>items.filter(i=>picked.has(i.id));
+const label=(v,from)=>(from?'от ':'')+fmt(v)+' р.';
+function roll(to,from){
+  cancelAnimationFrame(raf);
+  const start=shown,t0=performance.now();
+  if(calm){shown=to;totalEl.textContent=label(to,from);return}
+  const step=t=>{const k=Math.min(1,(t-t0)/600);shown=Math.round(start+(to-start)*(1-Math.pow(1-k,3)));totalEl.textContent=label(shown,from);if(k<1)raf=requestAnimationFrame(step)};
+  raf=requestAnimationFrame(step);
+}
+function count(){const n=picked.size;$('#count').textContent=`${n} ${words(n)}, ${visit.classList.contains('open')?'скрыть':'открыть'} список`}
+function openPanel(o){visit.classList.toggle('open',o);toggle.setAttribute('aria-expanded',o);count()}
+function render(){
+  const l=list();
+  $$('.row').forEach(r=>r.setAttribute('aria-pressed',picked.has(+r.dataset.id)));
+  visit.classList.toggle('show',l.length>0);
+  document.body.classList.toggle('picking',l.length>0);
+  if(!l.length){openPanel(false);shown=0;return}
+  roll(l.reduce((s,i)=>s+i.price,0),l.some(i=>i.from));
+  count();
+  $('#chosen').innerHTML=l.map(i=>`<li><span>${i.name}</span><b>${label(i.price,i.from)}</b><button type="button" data-remove="${i.id}" aria-label="Убрать: ${i.name}">×</button></li>`).join('');
+}
+$('#groups').addEventListener('click',e=>{const r=e.target.closest('.row');if(!r)return;const id=+r.dataset.id;picked.has(id)?picked.delete(id):picked.add(id);render()});
+$('#chosen').addEventListener('click',e=>{const b=e.target.closest('[data-remove]');if(!b)return;picked.delete(+b.dataset.remove);render()});
+toggle.addEventListener('click',()=>openPanel(!visit.classList.contains('open')));
+addEventListener('keydown',e=>{if(e.key==='Escape')openPanel(false)});
+$('#clear').addEventListener('click',()=>{picked.clear();render()});
+function copy(text,btn){
+  const old=btn.dataset.label||(btn.dataset.label=btn.textContent);
+  const done=m=>{btn.textContent=m;setTimeout(()=>btn.textContent=old,2200)};
+  try{navigator.clipboard.writeText(text).then(()=>done('Скопировано'),()=>done('Не удалось скопировать'))}catch(e){done('Не удалось скопировать')}
+}
+$('#copy-phone').addEventListener('click',e=>copy('8 (901) 100-13-46',e.currentTarget));
+$('#copy-list').addEventListener('click',e=>{const l=list();copy('Салон «Айкон», мой визит:\n'+l.map(i=>`• ${i.name}: ${label(i.price,i.from)}`).join('\n')+`\nИтого: ${label(l.reduce((s,i)=>s+i.price,0),l.some(i=>i.from))}`,e.currentTarget)});
+const restore=d=>{(d?.picked||[]).forEach(i=>picked.add(i));render()};
+window.claude?.hot?.snapshot(()=>({picked:[...picked]}));
+window.claude?.hot?.ready?window.claude.hot.ready(restore):restore(window.claude?.hot?.data);
+
+/* барабан номера телефона */
+const phone=$('#phone');let n=0;
+phone.innerHTML='8 (901) 100-13-46'.split(' ').map(w=>`<span class="w" aria-hidden="true">${[...w].map(c=>/\d/.test(c)?`<span class="d"><span class="r" style="--n:${+c+10};--i:${n++}">${Array.from({length:20},(_,k)=>`<b>${k%10}</b>`).join('')}</span></span>`:`<span>${c}</span>`).join('')}</span>`).join('');
+
+/* появление и меню разделов */
+const once=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('seen');once.unobserve(e.target)}}),{threshold:.08});
+$$('.group').forEach(g=>once.observe(g));once.observe(phone);
+const cats=$('.cats'),links=$$('.cats a'),glider=$('.glider'),groups=$$('.group'),bar=$('#top-bar');
+let current=-1;
+function glide(i){
+  const a=links[i];
+  glider.style.width=a.offsetWidth+'px';glider.style.height=a.offsetHeight+'px';
+  glider.style.transform=`translate(${a.offsetLeft}px,${a.offsetTop}px)`;
+}
+function spy(){
+  bar.classList.toggle('solid',scrollY>40);
+  let i=0;groups.forEach((g,k)=>{if(g.getBoundingClientRect().top<innerHeight*.4)i=k});
+  if(i===current)return;current=i;
+  links.forEach((a,k)=>a.classList.toggle('on',k===i));glide(i);
+  if(cats.scrollWidth>cats.clientWidth)cats.scrollTo({left:links[i].offsetLeft-24,behavior:calm?'auto':'smooth'});
+}
+addEventListener('scroll',spy,{passive:true});spy();
+document.fonts?.ready.then(()=>glide(current));
+
+/* золотые пряди */
+const cv=$('#hair'),c=cv.getContext('2d');
+let W=0,H=0,S=[],visible=true,born=null,frame=0;
+const ptr={x:-999,y:-999,tx:-999,ty:-999,f:0};
+const rnd=(a,b)=>a+Math.random()*(b-a);
+function size(){
+  const d=Math.min(devicePixelRatio||1,2),w=cv.clientWidth,h=cv.clientHeight;
+  if(w===W&&h===H)return;W=w;H=h;cv.width=W*d;cv.height=H*d;c.setTransform(d,0,0,d,0,0);
+  const count=W<700?170:300;
+  S=Array.from({length:count},(_,i)=>{const u=i/(count-1)*2-1;return{u:u+rnd(-.06,.06),ph:rnd(0,6.28),amp:rnd(2,11),len:rnd(.82,1.12),w:rnd(.4,1.25),a:rnd(.18,.8),tone:Math.random()*3|0}}).sort(()=>Math.random()-.5);
+  if(calm)draw(9000);
+}
+function draw(t){
+  if(born===null)born=t;
+  const grow=calm?1:1-Math.pow(1-Math.min(1,(t-born)/2600),3),time=calm?0:t/1000,m=W<700;
+  c.clearRect(0,0,W,H);
+  const s=(time*.11)%1.6-.3;
+  const tones=[['#5d4314','#b58a2e','#f3da91'],['#7a591b','#d3ac50','#fff0bd'],['#3f2c0d','#8e6b22','#d9b766']].map(([a,b,hi])=>{
+    const g=c.createLinearGradient(W*.2,0,W*.75,H);
+    const stops=[[0,a],[.22,b],[.5,a],[.78,b],[1,a]];
+    const k=Math.max(.06,Math.min(.94,s));
+    stops.filter(p=>Math.abs(p[0]-k)>.1||p[0]===0||p[0]===1).concat([[k,hi]]).sort((x,y)=>x[0]-y[0]).forEach(p=>g.addColorStop(p[0],p[1]));
+    return g;
+  });
+  ptr.x+=(ptr.tx-ptr.x)*.14;ptr.y+=(ptr.ty-ptr.y)*.14;ptr.f*=.965;
+  const N=46,R=m?90:150;
+  c.lineCap='round';
+  for(const h of S){
+    c.beginPath();
+    const end=Math.max(2,Math.round(N*grow));
+    for(let i=0;i<=end;i++){
+      const p=i/N*h.len;
+      const spine=W*(m?.66:.68)+Math.sin(p*5.2-.6+time*.45)*W*(m?.2:.11)-p*p*W*(m?.14:.2);
+      const spread=W*(m?.3:.17)*(.55+.45*Math.sin(p*4.1+1.4+time*.3))+W*.02;
+      let x=spine+h.u*spread+Math.sin(p*9+h.ph+time*.9)*h.amp*p;
+      const y=-30+p*(H+60);
+      const dx=x-ptr.x,dy=y-ptr.y,d2=(dx*dx+dy*dy)/(R*R);
+      if(d2<4)x+=(dx<0?-1:1)*Math.exp(-d2*1.3)*R*.55*ptr.f;
+      i?c.lineTo(x,y):c.moveTo(x,y);
+    }
+    c.strokeStyle=tones[h.tone];c.globalAlpha=h.a;c.lineWidth=h.w;c.stroke();
+  }
+  c.globalAlpha=1;
+}
+function loop(t){draw(t);frame=visible&&!document.hidden?requestAnimationFrame(loop):0}
+const run=()=>{if(!calm&&!frame&&visible&&!document.hidden)frame=requestAnimationFrame(loop)};
+new ResizeObserver(()=>{size();glide(Math.max(0,current))}).observe(cv);
+size();run();
+const point=e=>{const r=cv.getBoundingClientRect();ptr.tx=e.clientX-r.left;ptr.ty=e.clientY-r.top;if(ptr.f<.05){ptr.x=ptr.tx;ptr.y=ptr.ty}ptr.f=1};
+$('.hero').addEventListener('pointermove',point);$('.hero').addEventListener('pointerdown',point);
+/* hero «прилипает», поэтому видимость считаем по прокрутке */
+addEventListener('scroll',()=>{visible=scrollY<innerHeight*1.05;run()},{passive:true});
+document.addEventListener('visibilitychange',run);
+})();
+</script>
+</body>
+</html>
